@@ -21,17 +21,17 @@ project's own folder. The three below are new captures from a real
 run of the code on 11 Dec 2026, opened and read back to check they
 show the running systems.
 
-![Telemetry dashboard, live run with 18 readings](../screenshots/Applied-Systems-DEV/telemetry-logger-live.png)
+![Telemetry dashboard, live run with 18 readings](screenshots/Applied-Systems-DEV/telemetry-logger-live.png)
 *Live dashboard on 11 Dec 2026: 18 readings stored, latest values
 206.16 kPa, 71.59 C, 0.96 mm/s, trend chart drawn from real data.*
 
-![Secure vault CLI, live run](../screenshots/Applied-Systems-DEV/secure-vault-live.png)
+![Secure vault CLI, live run](screenshots/Applied-Systems-DEV/secure-vault-live.png)
 *Real terminal session on 11 Dec 2026: init, add, get, list, a wrong
 master password refused, delete, and an empty vault at the end. The
 generated password printed by `get` is masked with asterisks in this
 image; the run really printed a 20-character generated password.*
 
-![QA bug tracker, live run with the 3 seeded bugs](../screenshots/Applied-Systems-DEV/qa-bug-tracker-live.png)
+![QA bug tracker, live run with the 3 seeded bugs](screenshots/Applied-Systems-DEV/qa-bug-tracker-live.png)
 *Live page on 11 Dec 2026, served over local HTTP: 3 seeded bugs,
 stats 3 total, 2 open, 1 critical open, 33% fix rate. Clicking Mark
 fixed in the same session moved the fix rate to 67%, and Export JSON
